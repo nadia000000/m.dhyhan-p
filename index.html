@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio | Nama Kamu</title>
+  <meta name="description" content="Portofolio seorang Beginner Developer: proyek, tech stack, dan layanan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- INTRO / LOADER -->
+  <div id="loader" aria-hidden="true">
+    <span class="fi fi1">TS</span>
+    <span class="fi fi2">⚛</span>
+    <span class="fi fi3">JS</span>
+    <span class="fi fi4">PY</span>
+    <div class="loader-center">
+      <small>WELCOME TO MY</small>
+      <h1>Porto<em>folio</em></h1>
+      <div class="bar"><span id="barFill"></span></div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="nav">
+    <a href="#home" class="logo"><span class="logo-mark">N</span>M.DHYHAN PRATAMA</a>
+    <nav id="menu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="burger" aria-label="Menu">☰</button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero container">
+      <div class="hero-text reveal">
+        <p class="eyebrow"><i class="dot"></i> Halo, saya</p>
+        <h2 class="big">MUHAMMAD<br /><span class="outline">DHYHAN PRATAMA</span></h2>
+        <p class="role">Seorang <b>mahasiswa sistem informasi</b></p>
+        <p class="lead">Motivasi belajar mahasiswa tumbuh kuat saat kamu menghubungkan tugas kuliah harian dengan tujuan jangka panjang, membangun rutinitas yang realistis, dan menjaga keseimbangan energi. </p>
+        <p class="status"><i class="dot"></i> Tersedia untuk project</p>
+        <div class="cta">
+          <a href="#projects" class="btn primary">Lihat Project →</a>
+          <a href="#contact" class="btn ghost">Kontak Saya ↗</a>
+        </div>
+      </div>
+
+      <div class="lanyard reveal" aria-hidden="true">
+        <div class="strap"></div>
+        <div class="id-card">
+          <div class="id-photo"><img src="foto.jpeg" alt="Foto Muhammad Dhyhan Pratama" /></div>
+          <div class="id-name">MUHAMMAD DHYHAN PRATAMA</div>
+          <div class="id-role"><br />MAHASISWA</div>
+          <div class="id-foot">ID · 2026</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="container about">
+      <div class="reveal">
+        <h2 class="title">Tentang <span class="g">Saya</span></h2>
+        <p class="sub">Transforming ideas into digital experiences</p>
+        <p>aya mahasiswa Program Studi Sistem Informasi angkatan 2026 di Universitas Muhammadiyah Bengkulu. Saya tertarik pada dunia teknologi, komputer, dan pengembangan sistem informasi.
+Saya senang mempelajari hal-hal baru, mengembangkan kemampuan diri,.</p>
+        <p>serta menambah pengalaman dan relasi melalui kegiatan akademik maupun organisasi.</p>
+        <ul class="ticks">
+          <li>Siap berkembang</li><li>Learning by building</li><li>Mengutamakan detail</li>
+        </ul>
+      </div>
+      <div class="avatar-wrap reveal">
+        <div class="avatar"><img src="foto.jpeg" alt="Foto Muhammad Dhyhan Pratama" /></div>
+        <em class="chip c1">● Available for work</em>
+        <em class="chip c2">Node.js · API</em>
+      </div>
+    </section>
+
+    <!-- TECH STACK -->
+    <section id="skills" class="container">
+      <p class="eyebrow center"><i class="dot"></i> MY SKILLS</p>
+      <h2 class="title center">TECH STACK</h2>
+      <p class="sub center">Tools I frequently use.</p>
+      <div class="stack">
+        <div class="stack-card reveal"><b>HTML5 &amp; CSS3</b><small>Web Foundation</small></div>
+        <div class="stack-card reveal"><b>JavaScript</b><small>Core Language</small></div>
+        <div class="stack-card reveal"><b>Fhotoshop</b><small>Server Runtime</small></div>
+        <div class="stack-card reveal"><b>Canva</b><small>Server Language</small></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="container">
+      <p class="eyebrow"><i class="dot"></i> 01 / WORK</p>
+      <h2 class="title">Project <span class="g">Pilihan Karya Saya</span></h2>
+      <p class="sub">Beberapa project yang pernah saya buat.</p>
+      <div class="grid projects">
+        <article class="card reveal">
+          <div class="thumb t1"><span>REST API<br /><i>for automation</i></span></div>
+          <h3>Contoh REST API</h3>
+          <p>Backend REST API dengan autentikasi dan dokumentasi endpoint. Ganti deskripsi ini dengan project kamu.</p>
+          <div class="tags"><span>Node.js</span><span>Express</span><span>MySQL</span></div>
+          <a href="#" class="more">Lihat detail ↗</a>
+        </article>
+        <article class="card reveal">
+          <div class="thumb t2"><span>Media<br /><i>Uploader</i></span></div>
+          <h3>Contoh Media Uploader</h3>
+          <p>Platform unggah file dengan validasi dan penyimpanan. Ganti dengan project kamu.</p>
+          <div class="tags"><span>JavaScript</span><span>PHP</span></div>
+          <a href="#" class="more">Lihat detail ↗</a>
+        </article>
+        <article class="card reveal">
+          <div class="thumb t3"><span>Task<br /><i>Tracker</i></span></div>
+          <h3>Contoh Aplikasi Tugas</h3>
+          <p>Aplikasi pencatat tugas sederhana dengan penyimpanan lokal. Ganti dengan project kamu.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <a href="#" class="more">Lihat detail ↗</a>
+        </article>
+      </div>
+    </section>
+
+    
+    <!-- CONTACT -->
+    <section id="contact" class="container">
+      <p class="eyebrow"><i class="dot"></i> GET IN TOUCH</p>
+      <h2 class="title">Mari <span class="g">Terhubung</span></h2>
+      <p class="sub">Open to ideas, collaboration, and conversation.</p>
+
+      <div class="contact-grid">
+        <div class="panel reveal">
+          <h3>Kontak M.DHYHAN PRATAMA</h3>
+          <a class="clink" href="mdhyhanpratama@gmai.com"><span>Email</span>mdhyhanpratama@gmai.com</a>
+          <a class="clink" href="https://tiktok.com/@dhyhan_" target="_blank" rel="noopener"><span>TikTok</span>@dhyhan</a>
+          <a class="clink" href="https://wa.me/085381294232" target="_blank" rel="noopener"><span>WhatsApp</span> +62 85381294232</a>
+          <a class="clink" href="https://github.com/dhyhan" target="_blank" rel="noopener"><span>GitHub</span> github.com/</a>
+        </div>
+
+        <div class="panel reveal">
+          <h3>Buka <span class="g">percakapan.</span></h3>
+          <p class="muted">Tinggalkan pesan atau komentar di bawah.</p>
+          <form id="chatForm">
+            <input id="cName" type="text" placeholder="Nama" required maxlength="40" />
+            <textarea id="cMsg" placeholder="Tulis pesan..." required maxlength="300" rows="3"></textarea>
+            <button class="btn primary" type="submit">Kirim ↗</button>
+          </form>
+          <ul id="chatList"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Nama Kamu. Dibuat dengan HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
